@@ -1,0 +1,8 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+upload_to_github.bat
+push_result.txt
